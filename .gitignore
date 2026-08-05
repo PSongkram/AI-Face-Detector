@@ -1,0 +1,31 @@
+# Data & model weights — never commit these (GitHub caps at 100 MB/file)
+data/
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Artifacts (keep the directory, ignore contents except a .gitkeep)
+artifacts/*
+!artifacts/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets
+.env
+kaggle.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Gradio
+flagged/
+gradio_cached_examples/

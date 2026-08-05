@@ -1,0 +1,15 @@
+# Core
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pillow>=10.0
+
+# Metrics + plots (training/eval only, but harmless in the Space)
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# Web demo
+gradio>=4.44
+
+# Dataset download helper (optional - only needed for scripts/get_data.py)
+#kaggle>=1.6
